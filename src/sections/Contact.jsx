@@ -3,13 +3,13 @@ import { Arrow, Reveal } from "../components/ui.jsx";
 
 export default function Contact() {
   return (
-    <section id="contact" className="bg-ink text-paper">
+    <section id="contact" className="bg-wine text-paper">
       <div className="container-x py-24 md:py-32">
         <Reveal className="grid gap-10 md:grid-cols-12">
-          <p className="label text-white/55 md:col-span-3 md:pt-3">08 / Contact</p>
+          <p className="label flex items-center gap-3 self-start text-gold-light md:col-span-3 md:pt-6"><span className="h-px w-6 bg-gold" />08 / Contact</p>
           <div className="md:col-span-9">
             <h2 className="font-display text-[clamp(2.8rem,6.5vw,5.2rem)] leading-[1] tracking-[-0.01em]">
-              Let’s build something <span className="italic text-[#e7b8bd]">together.</span>
+              Let’s build something <span className="italic text-gold-light">together.</span>
             </h2>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/70">{contact.intro}</p>
             <a href={`mailto:${contact.email}`} className="group mt-8 inline-flex items-center gap-3 text-xl text-paper md:text-2xl">
@@ -22,7 +22,7 @@ export default function Contact() {
                 .filter((s) => !s.href.startsWith("mailto:"))
                 .map((s) => (
                   <li key={s.label}>
-                    <a href={s.href} target="_blank" rel="noreferrer" className="group flex items-center justify-between bg-ink p-5 transition-colors hover:bg-white/[0.06]">
+                    <a href={s.href} target="_blank" rel="noreferrer" className="group flex items-center justify-between bg-wine p-5 transition-colors hover:bg-white/[0.06]">
                       <span>
                         <span className="block text-paper">{s.label}</span>
                         <span className="block text-sm text-white/55">{s.handle}</span>

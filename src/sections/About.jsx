@@ -19,10 +19,10 @@ export default function About() {
           </div>
         </div>
 
-        <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-3">
+        <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-gold/40 bg-gold/40 md:grid-cols-3">
           {about.obsessions.map((o) => (
-            <Reveal key={o.title} className="bg-surface p-7">
-              <h3 className="font-display text-2xl">{o.title}</h3>
+            <Reveal key={o.title} className="bg-accent-soft/60 p-7">
+              <h3 className="font-display text-2xl text-accent-deep">{o.title}</h3>
               <p className="mt-2 leading-relaxed text-ink-soft">{o.text}</p>
             </Reveal>
           ))}

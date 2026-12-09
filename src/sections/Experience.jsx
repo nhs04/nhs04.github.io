@@ -3,7 +3,7 @@ import { Logo, Reveal, SectionHead, Tag } from "../components/ui.jsx";
 
 export default function Experience() {
   return (
-    <section id="experience" className="border-t border-line bg-mist/50 py-24 md:py-32">
+    <section id="experience" className="py-24 md:py-32">
       <div className="container-x">
         <SectionHead n="04" label="Career" title="Experience" />
 

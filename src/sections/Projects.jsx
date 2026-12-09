@@ -14,7 +14,7 @@ function Card({ p, onOpen }) {
           <p className="mt-2 leading-relaxed text-ink-soft">{p.subtitle}</p>
           {p.badges && <p className="mt-3 text-sm text-muted">Award winning</p>}
         </div>
-        <span className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-ink transition-colors group-hover:border-accent group-hover:bg-accent group-hover:text-paper">
+        <span className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-ink transition-colors group-hover:border-accent-deep group-hover:bg-accent-deep group-hover:text-paper">
           <Arrow className="h-4 w-4" />
         </span>
       </div>
@@ -100,7 +100,7 @@ function Showcase({ p, onClose }) {
 export default function Projects() {
   const [open, setOpen] = useState(null);
   return (
-    <section id="projects" className="border-t border-line py-24 md:py-32">
+    <section id="projects" className="bg-mist py-24 md:py-32">
       <div className="container-x">
         <SectionHead n="05" label="Projects" title="Selected projects" intro="A few things I’ve designed and built. Open a project for the full story and screenshots." />
         <div className="mt-14 grid gap-6 md:grid-cols-2">

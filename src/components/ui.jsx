@@ -25,8 +25,8 @@ export function Reveal({ children, delay = 0, className = "", as = "div" }) {
 export function SectionHead({ n, label, title, intro, dark = false, className = "" }) {
   return (
     <Reveal className={`grid gap-6 md:grid-cols-12 ${className}`}>
-      <p className={`label md:col-span-3 md:pt-3 ${dark ? "text-white/60" : "text-accent"}`}>
-        {n} / {label}
+      <p className={`label flex items-center gap-3 self-start md:col-span-3 md:pt-3 ${dark ? "text-gold-light" : "text-accent"}`}>
+        <span className="h-px w-6 bg-gold" />{n} / {label}
       </p>
       <div className="md:col-span-9">
         <h2 className="font-display text-[clamp(2.4rem,5vw,3.8rem)] leading-[1.02] tracking-[-0.01em]">{title}</h2>

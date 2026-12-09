@@ -3,7 +3,7 @@ import { Img, Reveal, SectionHead } from "../components/ui.jsx";
 
 export default function Moments() {
   return (
-    <section id="moments" className="py-24 md:py-32">
+    <section id="moments" className="bg-cream py-24 md:py-32">
       <div className="container-x">
         <SectionHead n="07" label="Moments" title="In the field" intro="Conferences, talks, internships and campus life." />
         <div className="mt-14 columns-2 gap-4 md:columns-3 md:gap-6">

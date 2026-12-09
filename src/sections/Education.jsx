@@ -4,7 +4,7 @@ import { Img, Logo, Reveal, SectionHead } from "../components/ui.jsx";
 export default function Education() {
   const items = [...education].reverse(); // most recent first
   return (
-    <section id="education" className="border-t border-line bg-mist/50 py-24 md:py-32">
+    <section id="education" className="bg-mist py-24 md:py-32">
       <div className="container-x">
         <SectionHead n="02" label="Education" title="Where I studied" />
 

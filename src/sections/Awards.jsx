@@ -11,7 +11,7 @@ export default function Awards() {
             <Reveal key={a.title} delay={i * 0.05} className="flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04]">
               <Img src={a.image} alt={a.imageCaption} contain={a.fit === "contain"} position={a.position} className="aspect-[4/3] !bg-white/90" />
               <div className="flex-1 p-6">
-                <p className="label text-white/55">{a.category} · {a.year}</p>
+                <p className="label text-gold-light">{a.category} · {a.year}</p>
                 <h3 className="mt-2 font-display text-[1.7rem] leading-tight">{a.title}</h3>
                 <p className="mt-2 text-sm text-white/60">{a.issuer}</p>
                 <p className="mt-4 leading-relaxed text-white/80">{a.description}</p>

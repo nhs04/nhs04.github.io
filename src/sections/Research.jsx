@@ -11,7 +11,7 @@ const steps = [
 
 export default function Research() {
   return (
-    <section id="work" className="border-t border-line py-24 md:py-32">
+    <section id="work" className="bg-cream py-24 md:py-32">
       <div className="container-x">
         <SectionHead n="03" label="Research" title="Making AI-driven security analysis verifiable" />
 
@@ -19,7 +19,7 @@ export default function Research() {
           <article key={r.title} className="mt-14 grid gap-10 md:grid-cols-12">
             <Reveal className="md:col-span-4">
               <p className="label text-accent">{r.kind} · {r.year}</p>
-              <h3 className="mt-3 font-display text-5xl tracking-tight">{r.title}</h3>
+              <h3 className="mt-3 font-display text-5xl tracking-tight text-accent-deep">{r.title}</h3>
               <p className="mt-2 text-lg italic text-ink-soft">{r.fullName}</p>
               <div className="mt-6 flex items-center gap-3 border-t border-line pt-6">
                 <Logo src={r.logo} name={r.institution} className="h-11 w-11" />
@@ -36,11 +36,11 @@ export default function Research() {
         ))}
 
         <Reveal className="mt-14">
-          <ol className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-5">
+          <ol className="grid gap-px overflow-hidden rounded-2xl border border-gold/40 bg-gold/40 sm:grid-cols-5">
             {steps.map(([t, d], i) => (
               <li key={t} className="bg-surface p-5">
                 <p className="label text-accent">0{i + 1}</p>
-                <p className="mt-2 font-display text-2xl">{t}</p>
+                <p className="mt-2 font-display text-2xl text-accent-deep">{t}</p>
                 <p className="mt-1 text-sm leading-relaxed text-muted">{d}</p>
               </li>
             ))}
